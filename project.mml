@@ -1052,6 +1052,7 @@ Layer:
             (tags->'piste:difficulty') as ski_difficulty
           FROM planet_osm_line
           WHERE tags->'piste:difficulty' IS NOT NULL
+            AND (tags->'piste:type' IN ('downhill','snow_park','connection') OR tags->'piste:type' IS NULL)
         ) AS ski_piste
   - id: ski-piste-text
     geometry: linestring
@@ -1065,6 +1066,7 @@ Layer:
             (tags->'piste:difficulty') as ski_difficulty
           FROM planet_osm_line
           WHERE tags->'piste:difficulty' IS NOT NULL AND ref IS NOT NULL
+            AND (tags->'piste:type' IN ('downhill','snow_park','connection') OR tags->'piste:type' IS NULL)
         ) AS ski_piste_text
   - id: aerialways
     geometry: linestring

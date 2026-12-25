@@ -1,6 +1,5 @@
 #aerialways {
   [aerialway = 'cable_car'],
-  [aerialway = 'gondola'],
   [aerialway = 'mixed_lift'] {
     [zoom >= 12] {
       line/line-width: 1;
@@ -32,6 +31,7 @@
     }
   }
 
+  [aerialway = 'gondola'],
   [aerialway = 'chair_lift'],
   [aerialway = 'drag_lift'],
   [aerialway = 't-bar'],
